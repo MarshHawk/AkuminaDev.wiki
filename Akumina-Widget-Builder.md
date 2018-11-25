@@ -90,7 +90,7 @@ As you are learning about this tool, please keep in mind the tool was primarily 
 ## The "Definition" property
 This property will create the corrosponding widget definition within the Akumina implementation. Remember the widget definition is used as the 'configuration' for your widget. It is not inserted into any page, but rather sets the blue print for the instances of the widgets created.  Think of the defintion as the 'class' and an instance as the 'object' - You cannot create instances without the defintion.  The instances are what ends up being insert into the page.  Anytime you create a new instance, think of your instance as 'passing through' the definition.  Some of the properties, such as 'views' control which views are available when creating the instance, this helps enforce rules for your business users.
 
-```json
+```javascript
 "Definition": {
         "Name": "YourWidget", //Unique name for your widget
         "Class": "CustomerName.Widgets.YourWidget", // Akumina will create a new instance of this class and call the Init() method
@@ -143,7 +143,7 @@ This values can be used in the "type" field value
 | groupselector |
 
 ## The "Instance" property
-```json
+```javascript
 "Instances": [
         {
             "Name": "Your widget instance",
@@ -168,7 +168,7 @@ This values can be used in the "type" field value
 ```
 
 ## The "Options" property
-```json
+```javascript
 "Options": {
         "IsPartialDefinition": false, //when set to true the import process will only import the instance, most commonly used in subsites or deploying instances of OOB Akumina widgets, IE you dont have the full definition, but you want to deploy an instance, think Generic List Control
         "IsDashboardWidget": false
