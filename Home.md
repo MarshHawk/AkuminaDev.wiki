@@ -1,1 +1,3 @@
-Welcome to the AkuminaDev wiki!
+Welcome to the AkuminaDev wiki!  
+
+We are working on moving content over to this new project...
