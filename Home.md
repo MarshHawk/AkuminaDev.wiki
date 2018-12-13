@@ -2,4 +2,4 @@ Welcome to the AkuminaDev wiki!
 
 We are working on moving content over to this new project...
 
-Please visit [AkuminaTraining(https://github.com/akumina/AkuminaTraining) for documentation not yet moved here
+Please visit [AkuminaTraining](https://github.com/akumina/AkuminaTraining) for documentation not yet moved here
