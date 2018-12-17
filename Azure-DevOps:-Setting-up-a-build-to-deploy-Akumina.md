@@ -27,17 +27,26 @@ In the Build definition, click the plus icon (**+**) to add under **Agent job 1*
 
 In the command line option, please enter in the properties for the site deployer. Assuming you placed the site deployer at the root of the build (as instructed to earlier), then the following values will be used:
 
-TABLE HERE
+| Property | Value |
+| ------------- |---------------------|
+| Display name | Run Akumina.SiteDeployer |
+| Tool | $(Build.SourcesDirectory)\tools\Akumina.SiteDeployer.exe |
+| Arguments | options lists envdir "" assetdirectory DigitalWorkplaceCore spdirectory DigitalWorkplace spurl $(siteCollectionUrl) spuser $(siteCollectionUser) sppassword $(siteCollectionPassword) |
+| Reference name | CmdLine1 |
 
-> The **options** value highlighted above indicates what we want to deploy. In our example, we only have lists.
+> The **options** value above indicates what we want to deploy. In our example, we only have lists.
 
-> The **assetdirectory** value highlighted above depends on the name of your folder in the /sitedefinitions/ folder.
+> The **assetdirectory** value above depends on the name of your folder in the /sitedefinitions/ folder.
 See the Site deployer documentation for more information.
 
 
 In order to run, the deployer needs variables such as the site collection URl, username and password. We need to add the following:
 
-TABLE here
+| Property | Description |
+| ------------- |---------------------|
+| siteCollectionUrl | The site collection URL to deploy to. |
+| siteCollectionUser | The user to be used to connect to the site collection. |
+| siteCollectionPassword | Locked value - The password of the user to be used to connect to the site collection. |
 
 ![](https://akuminadownloads.blob.core.windows.net/wiki/training/images/azuredevops/5.png)
 
