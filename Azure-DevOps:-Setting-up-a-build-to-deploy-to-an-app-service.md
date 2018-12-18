@@ -60,7 +60,7 @@ After the service connection has been selected, you can then fill out the other 
 
 With the actions and the variables saved, we then need to **Save**. Click Save on the “**Save build pipeline**” dialog.
 
-![](https://akuminadownloads.blob.core.windows.net/wiki/training/images/azuredevops/7.png)
+![](https://akuminadownloads.blob.core.windows.net/wiki/training/images/azuredevops/savebuildpipeline.png)
 
 Once we save, we can then run the build – go back to builds, and either **Run** or **Queue** the build.
 
