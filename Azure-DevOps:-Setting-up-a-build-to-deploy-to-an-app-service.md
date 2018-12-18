@@ -70,13 +70,7 @@ We can then separately queue up the build to run later, by returning to **Pipeli
 
 ![](https://akuminadownloads.blob.core.windows.net/wiki/training/images/azuredevops/9.png)
 
-After the build runs, we will see its status. 
-
-![](https://akuminadownloads.blob.core.windows.net/wiki/training/images/azuredevops/10.png)
-
-And we can see the artifacts deployed into the site collection.
-
-![](https://akuminadownloads.blob.core.windows.net/wiki/training/images/azuredevops/11.png)
+After the build runs, we will see that the files are deployed into the specified location in the app service.
 
 References:
 * [Site Deployer: Continuous Site Package Deployment via a console app](https://github.com/akumina/AkuminaTraining/wiki/Site-Deployer:-Continuous-Site-Package-Deployment-via-a-console-app)
