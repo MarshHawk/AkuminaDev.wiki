@@ -33,7 +33,7 @@ In the FTP Upload properties dialog, enter in a display name. Then in the **FTP 
 
 Click **New service connection** and select **generic**.
 
-![](https://akuminadownloads.blob.core.windows.net/wiki/training/images/azuredevops/addgenericserviceconnection.png)
+![](https://akuminadownloads.blob.core.windows.net/wiki/training/images/azuredevops/genericserviceconnection.png)
 
 Fill out the Add a generic service connection dialog with the proper values:
 
