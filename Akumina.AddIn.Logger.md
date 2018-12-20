@@ -2,7 +2,7 @@
 Akumina 3.4 Framework and above
 
 # Akumina.AddIn.Logger
-The Akumina.AddIn.Logger namespace is used to log various elements within the Akumina framework.
+The **Akumina.AddIn.Logger** namespace is used to log various elements within the Akumina framework.
 
 # Errors
 To log an error, use the **WriteErrorLog** method:
