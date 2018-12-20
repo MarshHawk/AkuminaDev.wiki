@@ -28,3 +28,7 @@ To end the trace log:
     Akumina.AddIn.Logger.StopTraceLog('A custom trace log');
 
 > Note the names must match to close the trace.
+
+This will log the trace time in the console:
+
+    Akumina A custom trace log: 4427.97900390625ms
