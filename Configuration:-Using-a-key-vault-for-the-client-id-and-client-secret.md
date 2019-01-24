@@ -2,7 +2,7 @@
 Akumina 4.1.1901.0110 and later
 
 ## Introduction
-This article details how to configure the Akumina App Manager to obtain the client id and client secret from a keyvault.
+This article details how to configure the Akumina App Manager to obtain the client id and client secret from a key vault.
 
 ## Assumptions
 It is assumed that you have the **ClientId** and **ClientSecret** keys from the web.config file.
@@ -15,7 +15,7 @@ In the Azure key vault, create a new secret. For the **Value**, set it to be:
 With the respective values for **ClientId** and **ClientSecret**.
 
 ## Edit the config file
-Add the following key into appsettings, using the keyvault url as the value:
+Add the following key into appsettings, using the key vault url as the value:
 
     <add key="akumina:SpClientIdSecretKeyVaultUri" value="<keyvaulturi>"/>
 
