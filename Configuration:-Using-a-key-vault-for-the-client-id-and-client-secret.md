@@ -10,7 +10,9 @@ It is assumed that you have the **ClientId** and **ClientSecret** keys from the 
 ## Add the client id and secret to the key vault
 In the Azure key vault, create a new secret. For the **Value**, set it to be:
 
-    {"ClientID":"<value>","ClientSecret":"<value>"}
+    {"ClientId":"<value>","ClientSecret":"<value>"}
+
+>NOTE: This is case sensitive.
 
 With the respective values for **ClientId** and **ClientSecret**.
 
