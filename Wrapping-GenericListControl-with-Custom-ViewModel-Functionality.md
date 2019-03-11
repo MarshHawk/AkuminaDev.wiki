@@ -279,3 +279,6 @@ The function is housed in the Widget JS to allow retrieval of Widget properties.
     </section>
     <!-- end video -->
     {{/if}}
+
+
+**This page is still under construction. Revisions will be made in the future.**
