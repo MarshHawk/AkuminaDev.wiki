@@ -128,6 +128,6 @@ class AkMsGraphApiService {
 ``` 
 
 #### Basic Usage: Step 4
-Now it is possible to view the elapsed time between the start of the API call and when the the client received the data back from the server in the performance section of the debug dialog from the tray.
+Now it is possible to view the elapsed time between the start of the API call and when the the client received the data back from the server in the performance section of the debug dialog from the tray:
 
-****Hosted image needed
+![](https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/MarkAndMeasureCapture.PNG)
