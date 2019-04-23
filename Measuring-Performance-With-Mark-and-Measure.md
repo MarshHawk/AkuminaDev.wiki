@@ -73,7 +73,7 @@ Update the Fetch method to call AddMark with the string(s) of your choice:
       });
   }
 ```
-Note that we're instantiating a custom class ```AkMsGraphApiService``` to call the API (include this add the end of your MyFirstReactComponent.tsx file):
+Note that we're instantiating a custom class ```AkMsGraphApiService``` to call the API (include this at the end of your MyFirstReactComponent.tsx file):
 ```javascript
 class AkMsGraphApiService {
   static readonly GRAPH_BASE_ENDPOINT = "https://graph.microsoft.com/v1.0/";
