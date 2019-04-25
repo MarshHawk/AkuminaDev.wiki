@@ -13,7 +13,7 @@ Added more functionality around building pages
 
 ### Impersonator
 UserContext swapping, allows manipulation of the UserContext via this UI which enables navigation of the site with a "Mock" UserContext to see what the site would like through the eyes of another user (Does not bypass permission model)
-![](https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/AnchorImpersonator.PNG)
+![Impersonator](https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/AnchorImpersonator.PNG)
 
 ## Other Updates
 
@@ -26,3 +26,18 @@ UserContext swapping, allows manipulation of the UserContext via this UI which e
 
 
 ### New Debug Panel Options
+
+* Connector Call Count added to debugger - shows request count to service hub
+* Views In Use Tab added - helpful for determining which views are being loaded by the widgets on the page
+* Personas Tab added
+  * User Personas - shows currently logged in users personas (or impersonated personas in impersonation mode)
+  * All Personas - shows all registered personas within App Manager
+  * Persona Enabled Lists - indicated which Sharepoint Lists have Persona filtering enabled
+* Performance Tab updates
+  * General - overall load times as indicated by the browser / framework
+  * Page Lifecycle - added TYPE categorization for steps
+  * Mark and Measure - new interface for diagnosis Add Mark API calls - great for troubleshooting data calls
+* Renamed Page LifeCycle Tab to CONSTANTS which accurately better reflects its pupose
+* Widgets On Page - Updated to show page specific instance properties
+
+
