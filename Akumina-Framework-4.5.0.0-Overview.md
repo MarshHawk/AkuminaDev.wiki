@@ -14,7 +14,9 @@ UserContext swapping, allows manipulation of the UserContext via this UI which e
 
 <img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/AnchorImpersonatorNew.PNG" width="600">
 
-<img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/UserPropertiesImpersonated.png" width="500">
+Debugger shows impersonated properties
+
+<img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/UserPropertiesImpersonated.png" width="600">
 
 
 
