@@ -21,8 +21,16 @@ UserContext swapping, allows manipulation of the UserContext via this UI which e
 * TrayWidget updated (React)
 * PageListingWidget added
 
-### Configuration Context
-
+### Configuration Context additions
+* Akumina.Digispace.ConfigurationContext.**PageTypes**
+* Akumina.Digispace.ConfigurationContext.**ContainerLayouts**
+* Akumina.Digispace.ConfigurationContext.**PageLayouts**
+* Akumina.Digispace.ConfigurationContext.**PersonaEnabledLists**
+* Akumina.Digispace.ConfigurationContext.**Personas**
+* Akumina.Digispace.ConfigurationContext.**PageInactivityTimeOut**
+* Akumina.Digispace.ConfigurationContext.**DisableWidgetInstanceBrowserCache**
+* Akumina.Digispace.ConfigurationContext.**EnableAuthMessage**
+* Akumina.Digispace.ConfigurationContext.**AuthMessageSelector**
 
 ### New Debug Panel Options
 
@@ -43,5 +51,24 @@ UserContext swapping, allows manipulation of the UserContext via this UI which e
 
 * Renamed Page LifeCycle Tab to CONSTANTS which accurately better reflects its pupose
 * Widgets On Page - Updated to show page specific instance properties
+
+### Auth message
+This will reduce the affect of the OAUTH flow and users thinking the page 'double loads', message controlled by view in Content/Templates/Core/AuthenticatingMessage.html
+
+```json
+ConfigurationContext.EnableAuthMessage = true;
+```
+
+<img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/OneMomentWhileWeLogYouIn.PNG" width="350">
+
+### Inactivity Tracker
+
+This will force the user to do a refresh, helps with BACK button issues and random 403's caused by invalid SP session
+
+```json
+ConfigurationContext.PageInactivityTimeOut = 30; //in minutes
+```
+
+<img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/InactivityTracker.png" width="350">
 
 
