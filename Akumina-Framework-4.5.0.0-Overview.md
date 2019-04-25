@@ -48,7 +48,7 @@ Page specific properties have been introduced, this will reduce the number of wi
 * Akumina.Digispace.ConfigurationContext.**EnableAuthMessage**
 * Akumina.Digispace.ConfigurationContext.**AuthMessageSelector**
 
-### Widget Manager on front end updated
+### Widget Manager on front end updates
 
 <img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/WidgetManagerUpdates.PNG" width="600">
 
