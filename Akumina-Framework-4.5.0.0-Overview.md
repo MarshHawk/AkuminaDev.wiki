@@ -48,6 +48,15 @@ Page specific properties have been introduced, this will reduce the number of wi
 * Akumina.Digispace.ConfigurationContext.**EnableAuthMessage**
 * Akumina.Digispace.ConfigurationContext.**AuthMessageSelector**
 
+### Widget Manager on front end updated
+
+<img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/WidgetManagerUpdates.PNG" width="600">
+
+* Save property bag tied to page 
+* Preview Widget View functions more reliably also uses not yet saved properties
+* Added indicator to show instance properties are coming from page
+
+
 ### New Debug Panel Options
 
 <img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/DebuggerNew.png" width="600">
