@@ -5,15 +5,16 @@ Added more functionality around building pages
 * Manipulate Row Layout
 * Add Widget
 
-![](https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/AnchorPageBuilder.png)
+<img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/AnchorPageBuilder.png" width="600">
 
 ### Persona Builder
 
-![](https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/AnchorPersonaBuilder.png)
+<img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/AnchorPersonaBuilder.png" width="600">
 
 ### Impersonator
 UserContext swapping, allows manipulation of the UserContext via this UI which enables navigation of the site with a "Mock" UserContext to see what the site would like through the eyes of another user (Does not bypass permission model)
-![Impersonator](https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/AnchorImpersonator.PNG)
+
+<img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/AnchorImpersonatorNew.PNG" width="600">
 
 ## Other Updates
 
@@ -26,6 +27,8 @@ UserContext swapping, allows manipulation of the UserContext via this UI which e
 
 
 ### New Debug Panel Options
+
+<img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/DebuggerNew.PNG" width="600">
 
 * Connector Call Count added to debugger - shows request count to service hub
 * Views In Use Tab added - helpful for determining which views are being loaded by the widgets on the page
