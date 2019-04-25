@@ -8,7 +8,7 @@ Added more functionality around building pages
 <img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/AnchorPageBuilder.png" width="600">
 
 ### Persona Builder
-
+Friendly UI for Business users to group users based on AD attributes or another data source, people sync updates required as this grouping happens in the background automatically for quick retrieval on the front end
 <img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/AnchorPersonaBuilder.png" width="600">
 
 ### Impersonator
