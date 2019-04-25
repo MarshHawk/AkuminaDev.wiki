@@ -53,9 +53,11 @@ Page specific properties have been introduced, this will reduce the number of wi
 <img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/WidgetManagerUpdates.PNG" width="600">
 
 * Save property bag tied to page 
-* Preview Widget View functions more reliably also uses not yet saved properties
 * Added indicator to show instance properties are coming from page
-
+* Preview Widget View functions more reliably also uses not yet saved properties
+* New property type views for
+  * listselector
+  * itemselector
 
 ### New Debug Panel Options
 
