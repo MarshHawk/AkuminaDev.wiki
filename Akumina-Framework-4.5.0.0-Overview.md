@@ -58,6 +58,9 @@ Page specific properties have been introduced, this will reduce the number of wi
 * New property type views for
   * listselector
   * itemselector
+* New 'bottom bar' status added when hovering over widgets - great for seeing if widget is persona filtering
+
+<img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/WidgetManagerBottomBar.png" widget="600">
 
 ### New Debug Panel Options
 
