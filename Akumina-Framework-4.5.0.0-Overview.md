@@ -63,6 +63,15 @@ Page specific properties have been introduced, this will reduce the number of wi
 
 <img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/NewPropertyTypes.PNG" width="600">
 
+###List Selector
+<img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/ListSelector.PNG" width="600">
+
+###Item Selector
+
+<img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/ItemSelector.PNG" width="600">
+
+
+
 * New 'bottom bar' status added when hovering over widgets - great for seeing if widget is persona filtering
 
 <img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/WidgetManagerBottomBarNew.png" width="600">
