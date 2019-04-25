@@ -16,6 +16,8 @@ UserContext swapping, allows manipulation of the UserContext via this UI which e
 
 ### Page specific widget property bags
 
+Page specific properties have been introduced, this will reduce the number of widget instances and reduce the overhead of adding a new widget instance for minor property changes. Makes it very easy to change properties without affecting the same instance across other pages. For example,  Widget instance id '1' can show 3 items on /pages/test.aspx and the same widget instance id '1' can show 5 items on /pages/test2.aspx - without physically adding a new widget instance.
+
 <img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/WidgetPropertySaveForPage.PNG" width="600">
 
 <img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/PageSpecificProperties.png" width="600">
