@@ -57,12 +57,15 @@ Page specific properties have been introduced, this will reduce the number of wi
 * Save property bag tied to page 
 * Added indicator to show instance properties are coming from page
 * Preview Widget View functions more reliably also uses not yet saved properties
-* New property type views for
+* New property types support for widgets
   * listselector
   * itemselector
+
+<img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/NewPropertyTypes.PNG" width="600">
+
 * New 'bottom bar' status added when hovering over widgets - great for seeing if widget is persona filtering
 
-<img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/WidgetManagerBottomBarNew.png" widget="600">
+<img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/WidgetManagerBottomBarNew.png" width="600">
 
 ### New Debug Panel Options
 
