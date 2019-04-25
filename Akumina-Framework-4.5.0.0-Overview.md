@@ -14,6 +14,14 @@ UserContext swapping, allows manipulation of the UserContext via this UI which e
 
 <img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/AnchorImpersonatorNew.PNG" width="600">
 
+### Page specific widget property bags
+
+<img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/WidgetPropertySaveForPage.PNG" width="600">
+
+<img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/PageSpecificProperties.png" width="600">
+
+
+
 ## Other Updates
 
 ### 3 Widget updates
