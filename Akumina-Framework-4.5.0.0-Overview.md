@@ -1,4 +1,6 @@
 ## New Features - Anchor Items
+This doc is meant to be catered twords developers, end user documentation can be found on the [learning center](https://content.akumina.com/learningcenter/Content/Home.htm)
+
 ### Page (Experience) Builder
 Added more functionality around building pages through the use of the VirtualPageWidget
 
