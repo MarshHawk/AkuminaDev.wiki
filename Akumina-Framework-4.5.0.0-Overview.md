@@ -28,7 +28,7 @@ UserContext swapping, allows manipulation of the UserContext via this UI which e
 
 ### New Debug Panel Options
 
-<img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/DebuggerNew.PNG" width="600">
+<img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/DebuggerNew.png" width="600">
 
 * Connector Call Count added to debugger - shows request count to service hub
 * Views In Use Tab added - helpful for determining which views are being loaded by the widgets on the page
