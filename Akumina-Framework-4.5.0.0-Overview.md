@@ -38,8 +38,11 @@ UserContext swapping, allows manipulation of the UserContext via this UI which e
   * Persona Enabled Lists - indicated which Sharepoint Lists have Persona filtering enabled
 * Performance Tab updates
   * General - overall load times as indicated by the browser / framework
-  * Page Lifecycle - added TYPE categorization for steps
+  * Page Lifecycle - added TYPE categorization for steps, distinguish between core, shipped and custom
   * Mark and Measure - new interface for diagnosis Add Mark API calls - great for troubleshooting data calls
+
+<img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/MarkAndMeasure.png" width="500">
+
 * Renamed Page LifeCycle Tab to CONSTANTS which accurately better reflects its pupose
 * Widgets On Page - Updated to show page specific instance properties
 
