@@ -50,6 +50,10 @@ Page specific properties have been introduced, this will reduce the number of wi
 * Akumina.Digispace.ConfigurationContext.**EnableAuthMessage**
 * Akumina.Digispace.ConfigurationContext.**AuthMessageSelector**
 
+### SiteContext additions
+* Akumina.Digispace.SiteContext.**ImplementationVersion**  
+Usage: [Forcing-latest-widget-javascript-updates](https://github.com/akumina/AkuminaDev/wiki/Akumina-SiteContext---Forcing-latest-widget-javascript-updates-to-be-fetched)
+
 ### Widget Manager on front end updates
 
 <img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/WidgetManagerUpdates.PNG" width="600">
@@ -63,10 +67,10 @@ Page specific properties have been introduced, this will reduce the number of wi
 
 <img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/NewPropertyTypes.PNG" width="600">
 
-###List Selector
+### List Selector
 <img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/ListSelector.PNG" width="600">
 
-###Item Selector
+### Item Selector
 
 <img src="https://akuminadownloads.blob.core.windows.net/wiki/AkuminaDev/ItemSelector.PNG" width="600">
 
