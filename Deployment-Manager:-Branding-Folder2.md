@@ -1,0 +1,3 @@
+The Branding folder contains all files that will be provisioned into the Style Library list upon deployment. The directories listed below will maintain their structure under the AssetDirectory folder within the Style Library when utilizing the OOB steps we provide with SampleSite deployer. Any files we want deployed to the Style Library should be placed within one of the listed directories.
+
+![image 7](https://akumina.azureedge.net/wiki/training/images/site_creator/image7.png)
