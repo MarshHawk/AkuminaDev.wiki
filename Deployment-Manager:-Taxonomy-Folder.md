@@ -1,0 +1,1 @@
+The Taxonomy folder contains SharePoint Taxonomy term store definitions that are deployed.
