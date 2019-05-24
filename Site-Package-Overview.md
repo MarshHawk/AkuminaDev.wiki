@@ -11,7 +11,7 @@ These are called "Site Packages", and are available for selection via the deploy
 Each site package has properties defined, which allow the end user to enter the value in the process of creating or deploying a site. These properties can be simple types such as a textbox, checkbox, dropdown, etc, or more complex such as an image upload, as shown below:
 ![](http://akumina.com/learning-center/ImagesExt/image656_14.jpg)
 
-The site package is a collection of steps that get executed by the Deployment Manager; those steps in turn execute instructions. It is a programmable framework using the SDK and for more information look at the SDK documentation [here](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Custom-Site-Definition-Components).
+The site package is a collection of steps that get executed by the Deployment Manager; those steps in turn execute instructions. It is a programmable framework using the SDK and for more information look at the SDK documentation [here](https://github.com/akumina/AkuminaDev/wiki/Deployment-Manager:-Custom-Site-Definition-Components).
 
 # Site Package folders
 The Site Package instructions are located in **_AppManager path_/SiteDefinitions/** - and inside each folder are the instructions needed for the common steps in the site packages.
