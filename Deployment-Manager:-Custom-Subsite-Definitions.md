@@ -5,7 +5,7 @@ Akumina Foundation 3.3.0.0 and above
 You can download the code the for SampleSite project [here](https://github.com/akumina/AkuminaTraining/blob/master/SiteProvisioning.SampleSite/SiteProvisioning.SampleSite.zip)
 
 ## Overview
-The [Deployment Manager SDK](https://github.com/akumina/AkuminaDev/wiki/Deployment Manager:-Custom-Site-Definition-Components) allows us to define custom site definitions to **subsites** as well as root sites. A subsite definition is essentially the same as a root site definition with the following differences:
+The [Deployment Manager SDK](https://github.com/akumina/AkuminaDev/wiki/Deployment-Manager:-Custom-Site-Definition-Components) allows us to define custom site definitions to **subsites** as well as root sites. A subsite definition is essentially the same as a root site definition with the following differences:
 * Subsite Definitions require User Input for the **Title**, **Url**, and whether or not to **Inherit Permissions**
 * Subsite Definitions require a step that creates a new Subsite from user inputs
 * Subsite Definitions do not need to provision branding files
