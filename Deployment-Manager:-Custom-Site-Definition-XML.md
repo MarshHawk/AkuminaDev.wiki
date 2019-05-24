@@ -2,51 +2,20 @@
 We use xml files throughout our SampleSite to provide information about our site to the Deployment App. Here we will go into detail about customizing them.
 
 ### ContentTypes.xml
-We define the Content Types we want added to our site in the ContentTypes.xml file within the ContentTypes folder. Link to a sample ContentTypes folder https://github.com/akumina/AkuminaDev/wiki/Site-Package:-ContentTypes-Folder
+We define the Content Types we want added to our site in the ContentTypes.xml file within the ContentTypes folder. Link to an example ContentTypes folder https://github.com/akumina/AkuminaDev/wiki/Site-Package:-ContentTypes-Folder
 
 ### Lists.xml
-We define the lists we want added to the site in the Lists.xml file within the ListDefinitions folder. Link to a sample ListDefinitions folder https://github.com/akumina/AkuminaDev/wiki/Site-Package:-ListDefinitions-Folder
+We define the lists we want added to the site in the Lists.xml file within the ListDefinitions folder. Link to an example ListDefinitions folder https://github.com/akumina/AkuminaDev/wiki/Site-Package:-ListDefinitions-Folder
 
 ### pages.xml
-The PageContent folder will contain the pages.xml file. The pages.xml file contains the markup that will be deployed to the pages by the AddControlsToPages.cs step. Link to a sample PageContent folder https://github.com/akumina/AkuminaDev/wiki/Site-Package:-PageContent-Folder
+The PageContent folder will contain the pages.xml file. The pages.xml file contains the markup that will be deployed to the pages by the AddControlsToPages.cs step. Link to an example PageContent folder https://github.com/akumina/AkuminaDev/wiki/Site-Package:-PageContent-Folder
 
 ### PageLayouts – Elements.xml
-When we add new .aspx files to the PageLayouts folder, we need to customize the Elements.xml file, which informs the Deployment Manager App of what layouts to deploy. Below is a sample Elements.xml file.
-```xml
-<pagelayouts>
-  <pagelayout name="DigitalWorkspace1ColumnPageLayout.aspx" folder="" title="Digital   Workspace 1 Column Page Layout" publishingAssociatedContentType=";#AkuminaIgnite;#0x010100C568DB52D9D0A14D9B2FDCC96666E9F2007948130EC3DB064584E219954237AF39002C646921DEB14195B1E318F903889C55;#" />
-  <pagelayout name="DigitalWorkspace2ColumnLeftPageLayout.aspx" folder="" title="Digital Workspace 2 Column Left Page Layout" publishingAssociatedContentType=";#AkuminaIgnite;#0x010100C568DB52D9D0A14D9B2FDCC96666E9F2007948130EC3DB064584E219954237AF39002C646921DEB14195B1E318F903889C55;#" />
-  <pagelayout name="DigitalWorkspaceDashboardPageLayout.aspx" folder="" title="Digital Workspace Dashboard Layout" publishingAssociatedContentType=";#AkuminaIgnite;#0x010100C568DB52D9D0A14D9B2FDCC96666E9F2007948130EC3DB064584E219954237AF39002C646921DEB14195B1E318F903889C55;#" />
-</pagelayouts>
-```
-We define a page layout and its properties within the page layout tag. The name attribute is the file name of the page layout file, ie DigitalWorkspace1ColumnPageLayout.aspx. The title attribute is the display name, ie Digital Workspace 1 Column Page Layout. The folder attribute indicates the folder that the layout is stored in within the Masterpage Gallery. The publishingAssociatedContentType is the content type associated with the page layout. The value set to this attribute must be of the following format:
-```xml
-=";#<ContentTypeName>;#<ContentTypeId>;#"
-```
-The ContentTypeId will be in hexadecimal format.
-However, we automatically create the AkuminaIgnite page layout content type with the AddPageLayouts.cs step, so assigning the publishingAssociatedContentType of new page layouts to be AkuminaIgnite will work just fine.
-```xml
-publishingAssociatedContentType=";#AkuminaIgnite;#0x010100C568DB52D9D0A14D9B2FDCC96666E9F2007948130EC3DB064584E219954237AF39002C646921DEB14195B1E318F903889C55;#"
-```
-After we add a new page layout to the file we need to add an associated entry to the Elements.xml file. For example, if we add the layout SampleLayout.aspx we will add the following entry to our Elements.xml.
-```xml
-<pagelayout name="SampleLayout.aspx" folder="" title="Sample Page Layout" publishingAssociatedContentType=";#AkuminaIgnite;#0x010100C568DB52D9D0A14D9B2FDCC96666E9F2007948130EC3DB064584E219954237AF39002C646921DEB14195B1E318F903889C55;#" />
-```
+When we add new .aspx files to the PageLayouts folder, we need to customize the Elements.xml file, which informs the Deployment Manager App of what layouts to deploy. Link to an example PageLayouts folder https://github.com/akumina/AkuminaDev/wiki/Site-Package:-PageLayouts-Folder
+
 
 ### Pages – Elements.xml
-The Pages folder contains an Elements.xml file that designates that pages that are deployed to the Pages Library. An example Elements.xml file that adds 3 pages to the site is shown below:
-```xml
-<pages>
-  <page name="CompanyCalendar.aspx" layout="DigitalWorkspace1ColumnPageLayout.aspx" title="Company Calendar Page"/>
-  <page name="Dashboard.aspx" layout="DigitalWorkspaceDashboardPageLayout.aspx" title="My Dashboard Page"/>
-  <page name="Departments.aspx" layout="DigitalWorkspace1ColumnPageLayout.aspx" title="Department Listing Page"/>
-</pages>
-```
-
-A Page is defined within the page tag. The name attribute is the file name of the page (this will be a aspx file). The layout attribute is the page layout that the page is inheriting. The title attribute is the display name. Now if we wanted to create a Sample.aspx page using our SampleLayout.aspx described in the previous section, we would add the following entry to our Elements.xml
-```xml
-<page name="Sample.aspx" layout="SampleLayout.aspx" title="Sample Page"/>
-```
+The Pages folder contains an Elements.xml file that designates that pages that are deployed to the Pages Library. Link to an example Pages folder https://github.com/akumina/AkuminaDev/wiki/Site-Package:-Pages-Folder
 
 ## References
 To learn how to leverage the Deployment Manager SDK see the following articles:
