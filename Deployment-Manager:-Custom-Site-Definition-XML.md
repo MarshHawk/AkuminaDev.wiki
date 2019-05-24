@@ -2,10 +2,10 @@
 We use xml files throughout our SampleSite to provide information about our site to the Deployment App. Here we will go into detail about customizing them.
 
 ### ContentTypes.xml
-We define the Content Types we want added to our site in the ContentTypes.xml file within the ContentTypes folder. Link to an example ContentTypes folder (https://github.com/akumina/AkuminaDev/wiki/Site-Package:-ContentTypes-Folder)
+We define the Content Types we want added to our site in the ContentTypes.xml file within the ContentTypes folder. An example [ContentTypes folder](https://github.com/akumina/AkuminaDev/wiki/Site-Package:-ContentTypes-Folder)
 
 ### Lists.xml
-We define the lists we want added to the site in the Lists.xml file within the ListDefinitions folder. Link to an example ListDefinitions folder (https://github.com/akumina/AkuminaDev/wiki/Site-Package:-ListDefinitions-Folder)
+We define the lists we want added to the site in the Lists.xml file within the ListDefinitions folder. An example [ListDefinitions folder] (https://github.com/akumina/AkuminaDev/wiki/Site-Package:-ListDefinitions-Folder)
 
 ### pages.xml
 The PageContent folder will contain the pages.xml file. The pages.xml file contains the markup that will be deployed to the pages by the AddControlsToPages.cs step. Link to an example PageContent folder (https://github.com/akumina/AkuminaDev/wiki/Site-Package:-PageContent-Folder)
