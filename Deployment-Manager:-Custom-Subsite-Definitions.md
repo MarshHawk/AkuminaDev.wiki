@@ -5,7 +5,7 @@ Akumina Foundation 3.3.0.0 and above
 You can download the code the for SampleSite project [here](https://github.com/akumina/AkuminaTraining/blob/master/SiteProvisioning.SampleSite/SiteProvisioning.SampleSite.zip)
 
 ## Overview
-The [Deployment Manager SDK](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Custom-Site-Definition-Components) allows us to define custom site definitions to **subsites** as well as root sites. A subsite definition is essentially the same as a root site definition with the following differences:
+The [Deployment Manager SDK](https://github.com/akumina/AkuminaDev/wiki/Site-Creator:-Custom-Site-Definition-Components) allows us to define custom site definitions to **subsites** as well as root sites. A subsite definition is essentially the same as a root site definition with the following differences:
 * Subsite Definitions require User Input for the **Title**, **Url**, and whether or not to **Inherit Permissions**
 * Subsite Definitions require a step that creates a new Subsite from user inputs
 * Subsite Definitions do not need to provision branding files
@@ -15,7 +15,7 @@ The [Deployment Manager SDK](https://github.com/akumina/AkuminaTraining/wiki/Dep
 The following article will go through the elements of a basic subsite definition
 
 ## The C# class inheriting the SiteProvisionerSiteBase class
-This file inherits the SiteProvisionerSiteBase class and assembles our step classes into a list of steps which is seen in the Deployment Manager App UI. We will cover the differences between a [root site definition](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-Components#the-c-class-inheriting-the-siteprovisionersitebase-class) and the subsite definition here. A sample subsite instance, SampleSubSite.cs, is shown below.  
+This file inherits the SiteProvisionerSiteBase class and assembles our step classes into a list of steps which is seen in the Deployment Manager App UI. We will cover the differences between a [root site definition](https://github.com/akumina/AkuminaDev/wiki/Site-Creator:-Custom-Site-Definition-Components#the-c-class-inheriting-the-siteprovisionersitebase-class) and the subsite definition here. A sample subsite instance, SampleSubSite.cs, is shown below.  
 ```c#
 public class SampleSubSite : SiteProvisionerSiteBase
     {
@@ -121,13 +121,13 @@ The assets needed for the deployment of subsites are a subset of those needed fo
 The ContentEditor folder contains the ContentEditor.xml file, we need this for deploying our widgets. **Do not edit or delete this file**.
 
 ### ListDefinitions
-The ListDefinitions folder contains information that the Site Creator App uses to create lists on the subsite. This information is stored in an xml file called [Lists.xml](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-XML#listsxml). 
+The ListDefinitions folder contains information that the Site Creator App uses to create lists on the subsite. This information is stored in an xml file called [Lists.xml](https://github.com/akumina/AkuminaDev/wiki/Site-Creator:-Custom-Site-Definition-XML#listsxml). 
 
 ### PageContent
-The PageContent folder contains information that the Deployment Manager App will use to add content to the pages we create. This information is stored within an xml file called [pages.xml](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-XML#pagesxml).
+The PageContent folder contains information that the Deployment Manager App will use to add content to the pages we create. This information is stored within an xml file called [pages.xml](https://github.com/akumina/AkuminaDev/wiki/Site-Creator:-Custom-Site-Definition-XML#pagesxml).
 
 ### Pages
-The Pages folder designates the pages that are deployed to the Pages Library of our subsite. This information is stored within an xml file called [Elements.xml](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-XML#pagelayouts--elementsxml). Our pages will need to reference layouts that are deployed on the root site.
+The Pages folder designates the pages that are deployed to the Pages Library of our subsite. This information is stored within an xml file called [Elements.xml](https://github.com/akumina/AkuminaDev/wiki/Site-Creator:-Custom-Site-Definition-XML#pagelayouts--elementsxml). Our pages will need to reference layouts that are deployed on the root site.
 
 ### ProvisionerFiles
 Within the ProvisionerFiles folder we will store our provisioning javascript. Having a provisioning javascript file is required for the deployment view to function. The provisioning javascript for a subsite is shown below. This file can be modified to enhance the UI functionality of the deployment view
