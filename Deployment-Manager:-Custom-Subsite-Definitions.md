@@ -344,7 +344,7 @@ if ((typeof SiteCreator.SampleSubSite) === 'undefined') {
 ```
 
 ### UploadFiles
-The UploadFiles folder contains all files that we want uploaded to SharePoint file libraries within our site via the UploadFiles.cs step. See [UploadFiles](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Custom-Site-Definition-Components#uploadfiles) for more details.
+The UploadFiles folder contains all files that we want uploaded to SharePoint file libraries within our site via the UploadFiles.cs step. See [UploadFiles](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Custom-Site-Definition-Components#uploadfiles) for more details.
 
 ## Download
 You can download the code the for SampleSite project [here](https://github.com/akumina/AkuminaTraining/blob/master/SiteProvisioning.SampleSite/SiteProvisioning.SampleSite.zip)
