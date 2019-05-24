@@ -335,7 +335,7 @@ You can download the code the for SampleSite project [here](https://github.com/a
 To learn how to leverage the Deployment Manager SDK see the following articles:
 * [Overview](https://github.com/akumina/AkuminaDev/wiki/Deployment-Manager:-Overview)
 * [Adding A Custom Site Definition](https://github.com/akumina/AkuminaDev/wiki/Deployment-Manager:-Adding-A-Custom-Site-Definition)
-* [Core Step Classes](https://github.com/akumina/AkuminaDev/wiki/Deployment-Manger:-Core-Step-Classes)
+* [Core Step Classes](https://github.com/akumina/AkuminaDev/wiki/Deployment-Manager:-Core-Step-Classes)
 * [Custom Site Definition Components](https://github.com/akumina/AkuminaDev/wiki/Deployment-Manager:-Custom-Site-Definition-Components)
 * [Custom Subsite Definitions](https://github.com/akumina/AkuminaDev/wiki/Deployment-Manager:-Custom-Subsite-Definitions)
 * [Sample Step Code](https://github.com/akumina/AkuminaDev/wiki/Deployment-Manager:-Sample-Step-Code)
