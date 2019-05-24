@@ -1,7 +1,7 @@
 # Overview
-The Deployment Manager App is a powerful feature within the Akumina Framework that allows us to deploy custom objects to a SharePoint site. We package these custom objects into a **Site Package**, or **Custom Site Definition**, which can be implemented through the Deployment Manager SDK and is covered in [additional articles](https://github.com/akumina/AkuminaTraining/wiki/Site-Creator:-Overview#references). Below we will take a high level view at Deployment Manager functionality.
+The Deployment Manager App is a powerful feature within the Akumina Framework that allows us to deploy custom objects to a SharePoint site. We package these custom objects into a **Site Package**, or **Custom Site Definition**, which can be implemented through the Deployment Manager SDK and is covered in [additional articles](https://github.com/akumina/AkuminaDev/wiki/Site-Creator:-Overview#references). Below we will take a high level view at Deployment Manager functionality.
 
-> For information on site packages, please see [Site Packages Overview](https://github.com/akumina/AkuminaTraining/wiki/Site-Package-Overview).
+> For information on site packages, please see [Site Packages Overview](https://github.com/akumina/AkuminaDev/wiki/Site-Package-Overview).
 
 > Site packages can also deployed using continuous integration via a console app.
 
@@ -19,10 +19,10 @@ Once we deploy all steps from our site collection, our branding objects will be 
 
 ### References
 To learn how to leverage the Deployment Manager SDK see the following articles:
-* [Adding A Custom Site Definition](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Adding-A-Custom-Site-Definition)
-* [Core Step Classes](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Core-Step-Classes)
-* [Custom Site Definition Components](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Custom-Site-Definition-Components)
-* [Custom Site Definition XML](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Custom-Site-Definition-XML)
-* [Custom Subsite Definitions](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Custom-Subsite-Definitions)
-* [Sample Step Code](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Sample-Step-Code)
-* [Supported Tokens](https://github.com/akumina/AkuminaTraining/wiki/Deployment-Manager:-Supported-Tokens)
+* [Adding A Custom Site Definition](https://github.com/akumina/AkuminaDev/wiki/Deployment-Manager:-Adding-A-Custom-Site-Definition)
+* [Core Step Classes](https://github.com/akumina/AkuminaDev/wiki/Deployment-Manager:-Core-Step-Classes)
+* [Custom Site Definition Components](https://github.com/akumina/AkuminaDev/wiki/Deployment-Manager:-Custom-Site-Definition-Components)
+* [Custom Site Definition XML](https://github.com/akumina/AkuminaDev/wiki/Deployment-Manager:-Custom-Site-Definition-XML)
+* [Custom Subsite Definitions](https://github.com/akumina/AkuminaDev/wiki/Deployment-Manager:-Custom-Subsite-Definitions)
+* [Sample Step Code](https://github.com/akumina/AkuminaDev/wiki/Deployment-Manager:-Sample-Step-Code)
+* [Supported Tokens](https://github.com/akumina/AkuminaDev/wiki/Deployment-Manager:-Supported-Tokens)
