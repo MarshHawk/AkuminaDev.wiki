@@ -29,3 +29,5 @@ Other allowable values are:
 
     <add key="akumina:RedisTokenCacheExpirationMode" value="Never" />
 
+## See also
+* [Configuring Redis Caching](https://content.akumina.com/learningcenter/Content/ConfiguringRedisCache.htm)
